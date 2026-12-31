@@ -11,7 +11,7 @@
 
 [**App Store에서 받기**](https://apps.apple.com/app/id6826470064) · [소개 페이지](https://aruu.dev/aru/)
 
-<sub>Mac App Store ₩4,400 1회 결제 · 구독·광고 없음 · Apple Silicon·Intel 맥 · 서버도 계정도 없음 · 아이폰·Windows 버전 준비 중</sub>
+<sub>Mac App Store 무료 · 구독·광고 없음 · Apple Silicon·Intel 맥 · 서버도 계정도 없음 · 아이폰·Windows 버전 준비 중</sub>
 
 <br>
 
