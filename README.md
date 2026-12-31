@@ -9,7 +9,7 @@
 하루 종일 작업 창 위에 떠 있는 작은 할 일 창.<br>
 핀으로 늘 위에 두고 투명도로 뒤를 비춰 보고, 끝내지 못한 일은 자정에 다음 날로.
 
-[**App Store에서 받기**](https://apps.apple.com/app/id6826470064) · [소개 페이지](https://aruu.dev/aru/)
+[**App Store에서 받기**](https://apps.apple.com/kr/app/id6826470064) · [소개 페이지](https://aruu.dev/aru/)
 
 <sub>Mac App Store 무료 · 구독·광고 없음 · Apple Silicon·Intel 맥 · 서버도 계정도 없음 · 아이폰·Windows 버전 준비 중</sub>
 
@@ -110,7 +110,7 @@ Claude 데스크톱은 설정의 개발자 탭에서 `claude_desktop_config.json
 
 ## 설치
 
-[App Store](https://apps.apple.com/app/id6826470064)에서 받는다. 업데이트도 App Store가 맡는다.
+[App Store](https://apps.apple.com/kr/app/id6826470064)에서 받는다. 업데이트도 App Store가 맡는다.
 
 **앞으로:** 아이폰·Windows 버전을 준비하고 있다. 맥에서 산 Aru 그대로 아이폰에서도 추가 결제 없이 쓰고, 기기끼리 할 일이 맞춰지게 한다(Windows판은 Microsoft Store라 따로 산다).
 
